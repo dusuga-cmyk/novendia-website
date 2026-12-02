@@ -217,10 +217,19 @@ main img:not([src*="logo"]){filter:saturate(.72) brightness(.96)}
 .pp-cta{width:100%;margin-top:6px}
 .pp-foot{display:flex;justify-content:space-between;border-top:1px solid rgba(238,233,223,.14);padding-top:6px;margin-top:4px}
 .pp-foot button{background:none;border:0;color:rgba(238,233,223,.7);font-size:14px;min-height:44px;cursor:pointer;padding:0 4px}
-@media (max-width:720px){.pp{align-items:flex-end;padding:0}.pp-card{width:100%;border-left:0;border-right:0;border-bottom:0;border-radius:16px 16px 0 0;padding:26px 22px 14px;gap:10px;animation-name:ppUp}.pp-3{font-size:92px}.pp-card h2{font-size:23px}.pp-card p{font-size:14px}}
+@media (max-width:720px){.pp{padding:18px}.pp-card{padding:26px 20px 12px;gap:10px;max-height:calc(100vh - 36px);overflow:auto}.pp-3{font-size:84px}.pp-r{font-size:20px;padding-bottom:8px}.pp-card h2{font-size:22px}.pp-card p{font-size:14px}.pp-stat b{font-size:26px}}
 @keyframes ppUp{from{transform:translateY(100%)}to{transform:none}}
 html.pp-open{overflow:hidden}
 .pp-card:focus{outline:none}
+
+.pp-stat{display:grid;grid-template-columns:auto auto auto 1fr;align-items:end;gap:10px;padding:12px 0;border-top:1px solid rgba(238,233,223,.14);border-bottom:1px solid rgba(238,233,223,.14)}
+.pp-stat>div{display:flex;flex-direction:column;gap:2px}
+.pp-stat b{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:30px;line-height:1;color:#EEE9DF}
+.pp-stat span{font-size:12px;color:rgba(238,233,223,.65)}
+.pp-stat i{font-style:normal;color:rgba(238,233,223,.45);padding-bottom:16px}
+.pp-stat .hi b{color:#FF6A2B}
+.pp-stat .ratio{justify-self:end;text-align:right}.pp-stat .ratio b{color:#FF6A2B}.pp-stat .ratio small{font-size:.6em}
+.pp-note{font-size:11.5px;color:rgba(238,233,223,.5)}
 </style>
 </head>
 <body>
@@ -390,9 +399,11 @@ html.pp-open{overflow:hidden}
 <div class="pp-num" aria-hidden="true"><span class="pp-r">ROUND</span><span class="pp-3">3</span></div>
 </div>
 <h2 id="pp-title">노벤디아,<br><em>모두의 창업</em> 3라운드 진출</h2>
-<p>연구실에서 시작해 러너들과 함께 달려 온 노벤디아가 모두의 창업 3라운드에 진출했습니다. 레이스는 계속됩니다.</p>
+<div class="pp-stat"><div><b>51,907</b><span>명 도전</span></div><i aria-hidden="true">→</i><div class="hi"><b>200</b><span>명 진출</span></div><div class="ratio"><b>260<small>:1</small></b><span>경쟁률</span></div></div>
+<p>일반·기술 트랙 5만 1,907명 중 200명. 연구실에서 시작해 러너들과 함께 달려 온 노벤디아의 레이스는 계속됩니다.</p>
 <div class="pp-track" aria-hidden="true"><i class="d"></i><i class="d"></i><i class="d"></i><i class="d on"></i><i class="d end"></i></div>
 <a class="btn pp-cta" href="brand.html">브랜드 이야기 보기</a>
+<span class="pp-note">「모두의 창업」 1기 일반·기술 트랙 기준</span>
 <div class="pp-foot"><button type="button" data-today>오늘 하루 보지 않기</button><button type="button" data-close>닫기</button></div>
 </div>
 </div>
