@@ -198,12 +198,11 @@ main img:not([src*="logo"]){filter:saturate(.72) brightness(.96)}
 
 .nb-strip{display:block;background:#FF6A2B;color:#0E1222;text-decoration:none}
 .nb-strip:hover{background:#FF7B42}
-.nb-in{display:flex;align-items:center;gap:10px 18px;min-height:48px;padding-top:8px;padding-bottom:8px;box-sizing:border-box}
-.nb-tag{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:14px;letter-spacing:.22em;color:#0E1222;white-space:nowrap;display:inline-flex;align-items:center;gap:8px}
-.nb-dot{width:7px;height:7px;border-radius:50%;background:#0E1222;box-shadow:0 0 0 4px rgba(14,18,34,.18)}
-.nb-txt{font-size:15px;line-height:1.5}.nb-txt b{font-weight:700;color:#0E1222}
-.nb-go{margin-left:auto;font-size:14px;font-weight:600;color:#0E1222;white-space:nowrap}
-@media (max-width:720px){.nb-in{flex-wrap:wrap;gap:2px 10px;min-height:56px}.nb-tag{font-size:12px;letter-spacing:.18em}.nb-txt{font-size:14px;flex:1 1 auto}.nb-go{display:none}}
+.nb-in{display:flex;align-items:center;gap:12px;min-height:52px;box-sizing:border-box}
+.nb-pill{flex:0 0 auto;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:15px;letter-spacing:.12em;line-height:1;background:#0E1222;color:#FF6A2B;padding:7px 10px 6px;border-radius:4px}
+.nb-txt{font-size:17px;line-height:1.3;letter-spacing:-.01em}.nb-txt b{font-weight:700;color:#0E1222}
+.nb-go{margin-left:auto;font-size:15px;font-weight:700;color:#0E1222;white-space:nowrap}
+@media (max-width:720px){.nb-in{gap:10px;min-height:52px}.nb-txt{font-size:16px}.nb-go{display:inline;font-size:18px;margin-left:auto}.nb-go{font-size:0}.nb-go::after{content:"→";font-size:20px}}
 
 .r3{position:relative;overflow:hidden;background:radial-gradient(120% 140% at 0% 0%,#2A1A20 0%,#141A33 45%,#0E1222 100%);border-top:1px solid rgba(255,106,43,.45);padding:clamp(64px,9vw,120px) 0}
 .r3-in{display:grid;grid-template-columns:auto 1fr;gap:clamp(28px,5vw,72px);align-items:center}
@@ -244,8 +243,8 @@ main img:not([src*="logo"]){filter:saturate(.72) brightness(.96)}
 </header>
 <a class="nb-strip" href="brand.html" aria-label="노벤디아, 모두의 창업 3라운드 진출. 브랜드 이야기 보기">
 <div class="wrap nb-in">
-<span class="nb-tag"><span class="nb-dot" aria-hidden="true"></span>CHECKPOINT · ROUND 3</span>
-<span class="nb-txt">노벤디아, <b>모두의 창업 3라운드 진출</b></span>
+<span class="nb-pill">ROUND 3</span>
+<span class="nb-txt"><b>모두의 창업 3라운드 진출</b></span>
 <span class="nb-go" aria-hidden="true">브랜드 이야기 →</span>
 </div>
 </a>
