@@ -195,6 +195,32 @@ main img:not([src*="logo"]){filter:saturate(.72) brightness(.96)}
 .ps-frame{position:relative;overflow:hidden;border-radius:10px;background:#0E1222}
 .ps-frame img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.78) brightness(.88) contrast(1.05)!important}
 .ps-frame::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 70px 24px rgba(14,18,34,.6)}
+
+.pp{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:20px}
+.pp[hidden]{display:none}
+.pp-bg{position:absolute;inset:0;background:rgba(5,7,15,.72);backdrop-filter:blur(3px)}
+.pp-card{position:relative;width:min(440px,100%);background:radial-gradient(120% 90% at 0% 0%,#2A1A20 0%,#141A33 50%,#0E1222 100%);border:1px solid rgba(255,106,43,.45);color:#EEE9DF;padding:34px 30px 22px;box-shadow:0 30px 80px rgba(0,0,0,.55);display:flex;flex-direction:column;gap:14px;animation:ppIn .35s ease-out}
+@keyframes ppIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.pp-x{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;background:none;color:rgba(238,233,223,.8);font-size:30px;line-height:1;cursor:pointer}
+.pp-top{display:flex;flex-direction:column;gap:6px}
+.pp-eye{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:13px;letter-spacing:.3em;color:#FF6A2B}
+.pp-num{display:flex;align-items:flex-end;gap:12px;font-family:'Barlow Condensed',sans-serif;font-weight:700;line-height:.8}
+.pp-r{font-size:24px;letter-spacing:.3em;padding-bottom:10px}
+.pp-3{font-size:118px;color:#FF6A2B;text-shadow:0 0 50px rgba(255,106,43,.4)}
+.pp-card h2{font-size:27px;line-height:1.3;font-weight:500;margin:4px 0 0}
+.pp-card h2 em{font-style:normal;font-weight:700;color:#FF6A2B}
+.pp-card p{font-size:15px;line-height:1.75;color:rgba(238,233,223,.8)}
+.pp-track{position:relative;display:flex;justify-content:space-between;margin:6px 0 4px;height:12px;align-items:center}
+.pp-track::before{content:"";position:absolute;left:0;right:0;top:5px;height:2px;background:linear-gradient(90deg,#FF6A2B 75%,rgba(238,233,223,.2) 75%)}
+.pp-track .d{position:relative;width:10px;height:10px;border-radius:50%;background:#FF6A2B}
+.pp-track .on{box-shadow:0 0 0 6px rgba(255,106,43,.28)}.pp-track .end{background:#3A3F58}
+.pp-cta{width:100%;margin-top:6px}
+.pp-foot{display:flex;justify-content:space-between;border-top:1px solid rgba(238,233,223,.14);padding-top:6px;margin-top:4px}
+.pp-foot button{background:none;border:0;color:rgba(238,233,223,.7);font-size:14px;min-height:44px;cursor:pointer;padding:0 4px}
+@media (max-width:720px){.pp{align-items:flex-end;padding:0}.pp-card{width:100%;border-left:0;border-right:0;border-bottom:0;border-radius:16px 16px 0 0;padding:26px 22px 14px;gap:10px;animation-name:ppUp}.pp-3{font-size:92px}.pp-card h2{font-size:23px}.pp-card p{font-size:14px}}
+@keyframes ppUp{from{transform:translateY(100%)}to{transform:none}}
+html.pp-open{overflow:hidden}
+.pp-card:focus{outline:none}
 </style>
 </head>
 <body>
@@ -354,5 +380,30 @@ main img:not([src*="logo"]){filter:saturate(.72) brightness(.96)}
 </div>
 </footer>
 </div>
+
+<div class="pp" id="r3pop" role="dialog" aria-modal="true" aria-labelledby="pp-title" hidden>
+<div class="pp-bg" data-close></div>
+<div class="pp-card" tabindex="-1">
+<button class="pp-x" type="button" aria-label="닫기" data-close>×</button>
+<div class="pp-top">
+<span class="pp-eye">CHECKPOINT PASSED</span>
+<div class="pp-num" aria-hidden="true"><span class="pp-r">ROUND</span><span class="pp-3">3</span></div>
+</div>
+<h2 id="pp-title">노벤디아,<br><em>모두의 창업</em> 3라운드 진출</h2>
+<p>연구실에서 시작해 러너들과 함께 달려 온 노벤디아가 모두의 창업 3라운드에 진출했습니다. 레이스는 계속됩니다.</p>
+<div class="pp-track" aria-hidden="true"><i class="d"></i><i class="d"></i><i class="d"></i><i class="d on"></i><i class="d end"></i></div>
+<a class="btn pp-cta" href="brand.html">브랜드 이야기 보기</a>
+<div class="pp-foot"><button type="button" data-today>오늘 하루 보지 않기</button><button type="button" data-close>닫기</button></div>
+</div>
+</div>
+<script>
+(function(){var el=document.getElementById('r3pop');if(!el)return;var K='nv_r3pop_hide_until';
+try{var u=+localStorage.getItem(K)||0;if(Date.now()<u)return;}catch(e){}
+function close(){el.hidden=true;document.documentElement.classList.remove('pp-open');}
+function open(){el.hidden=false;document.documentElement.classList.add('pp-open');el.querySelector('.pp-card').focus({preventScroll:true});}
+el.addEventListener('click',function(e){if(e.target.closest('[data-close]'))close();if(e.target.closest('[data-today]')){try{var d=new Date();d.setHours(24,0,0,0);localStorage.setItem(K,d.getTime());}catch(x){}close();}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!el.hidden)close();});
+setTimeout(open,600);})();
+</script>
 </body>
 </html>
