@@ -220,6 +220,8 @@ main img:not([src*="logo"]){filter:saturate(.72) brightness(.96)}
 @media (max-width:720px){.pp{padding:18px}.pp-card{padding:26px 20px 12px;gap:10px;max-height:calc(100vh - 36px);overflow:auto}.pp-3{font-size:84px}.pp-r{font-size:20px;padding-bottom:8px}.pp-card h2{font-size:22px}.pp-card p{font-size:14px}.pp-stat b{font-size:26px}}
 @keyframes ppUp{from{transform:translateY(100%)}to{transform:none}}
 html.pp-open{overflow:hidden}
+.pp-fin::before{background:#FF6A2B!important}
+.pp-3{letter-spacing:-.03em}
 .pp-card:focus{outline:none}
 
 .pp-stat{display:grid;grid-template-columns:auto auto auto 1fr;align-items:end;gap:10px;padding:12px 0;border-top:1px solid rgba(238,233,223,.14);border-bottom:1px solid rgba(238,233,223,.14)}
@@ -395,20 +397,20 @@ html.pp-open{overflow:hidden}
 <div class="pp-card" tabindex="-1">
 <button class="pp-x" type="button" aria-label="닫기" data-close>×</button>
 <div class="pp-top">
-<span class="pp-eye">CHECKPOINT PASSED</span>
-<div class="pp-num" aria-hidden="true"><span class="pp-r">ROUND</span><span class="pp-3">3</span></div>
+<span class="pp-eye">FINAL ROUND</span>
+<div class="pp-num" aria-hidden="true"><span class="pp-r">TOP</span><span class="pp-3">100</span></div>
 </div>
-<h2 id="pp-title">노벤디아,<br><em>모두의 창업</em> 3라운드 진출</h2>
-<div class="pp-stat"><div><b>51,907</b><span>명 도전</span></div><i aria-hidden="true">→</i><div class="hi"><b>200</b><span>명 진출</span></div><div class="ratio"><b>260<small>:1</small></b><span>경쟁률</span></div></div>
-<p>일반·기술 트랙 5만 1,907명 중 200명. 연구실에서 시작해 러너들과 함께 달려 온 노벤디아의 레이스는 계속됩니다.</p>
-<div class="pp-track" aria-hidden="true"><i class="d"></i><i class="d"></i><i class="d"></i><i class="d on"></i><i class="d end"></i></div>
+<h2 id="pp-title">노벤디아,<br><em>모두의 창업</em> 파이널 100인 진출</h2>
+<div class="pp-stat"><div><b>51,907</b><span>명 도전</span></div><i aria-hidden="true">→</i><div class="hi"><b>100</b><span>명 파이널</span></div><div class="ratio"><b>519<small>:1</small></b><span>경쟁률</span></div></div>
+<p>일반·기술 트랙 5만 1,907명 중 최종 100인. 연구실에서 시작해 러너들과 함께 달려 온 노벤디아가 결승선 앞에 섰습니다.</p>
+<div class="pp-track pp-fin" aria-hidden="true"><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d on"></i></div>
 <a class="btn pp-cta" href="brand.html">브랜드 이야기 보기</a>
 <span class="pp-note">「모두의 창업」 1기 일반·기술 트랙 기준</span>
 <div class="pp-foot"><button type="button" data-today>오늘 하루 보지 않기</button><button type="button" data-close>닫기</button></div>
 </div>
 </div>
 <script>
-(function(){var el=document.getElementById('r3pop');if(!el)return;var K='nv_r3pop_hide_until';
+(function(){var el=document.getElementById('r3pop');if(!el)return;var K='nv_final100_hide_until';
 try{var u=+localStorage.getItem(K)||0;if(Date.now()<u)return;}catch(e){}
 function close(){el.hidden=true;document.documentElement.classList.remove('pp-open');}
 function open(){el.hidden=false;document.documentElement.classList.add('pp-open');el.querySelector('.pp-card').focus({preventScroll:true});}
