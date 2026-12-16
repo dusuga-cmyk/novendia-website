@@ -145,6 +145,7 @@ main img:not([src*="logo"]){filter:saturate(.72) brightness(.96)}
 .ps-frame{position:relative;overflow:hidden;border-radius:10px;background:#0E1222}
 .ps-frame img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.78) brightness(.88) contrast(1.05)!important}
 .ps-frame::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 70px 24px rgba(14,18,34,.6)}
+@media (max-width:720px){footer.foot .wrap>div:first-child{column-gap:24px!important}footer.foot nav{flex:1 1 calc(50% - 12px)!important}}
 </style>
 </head>
 <body>
@@ -549,7 +550,12 @@ main img:not([src*="logo"]){filter:saturate(.72) brightness(.96)}
 <a href="index.html" style="min-height:32px;display:flex;align-items:center">홈</a>
 <a href="brand.html" style="min-height:32px;display:flex;align-items:center">브랜드</a>
 <a href="product.html" style="min-height:32px;display:flex;align-items:center">제품</a>
+<a href="reviews.html" style="min-height:32px;display:flex;align-items:center">후기</a>
+<a href="faq.html" style="min-height:32px;display:flex;align-items:center">FAQ</a>
 <a href="support.html" style="min-height:32px;display:flex;align-items:center">고객센터</a>
+</nav>
+<nav aria-label="러닝 가이드" style="flex:0 1 160px;display:flex;flex-direction:column;gap:4px;font-size:15px">
+<span style="font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:.14em;font-size:15px;color:rgba(242,237,228,.75);margin-bottom:6px">GUIDE</span>
 <a href="guide-chafing.html" style="min-height:32px;display:flex;align-items:center">러닝 쓸림 가이드</a>
 <a href="guide-compare.html" style="min-height:32px;display:flex;align-items:center">쓸림 방지 제품 비교</a>
 </nav>

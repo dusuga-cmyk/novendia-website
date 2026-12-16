@@ -80,6 +80,7 @@ main img:not([src*="logo"]){filter:saturate(.72) brightness(.96)}
 .mumu-card:hover{border-color:rgba(238,233,223,.35)}
 .mumu-tile{flex:0 0 auto;width:96px;height:124px;background:#fff;border-radius:12px;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .mumu-tile img{height:88%;width:auto;filter:none!important}
+@media (max-width:720px){footer.foot .wrap>div:first-child{column-gap:24px!important}footer.foot nav{flex:1 1 calc(50% - 12px)!important}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "AboutPage", "@id": "https://novendia.com/brand.html#webpage", "url": "https://novendia.com/brand.html", "name": "노벤디아 브랜드 이야기", "inLanguage": "ko-KR", "about": {"@id": "https://novendia.com/#organization"}}, {"@type": "Person", "@id": "https://novendia.com/brand.html#founder", "name": "장두석", "jobTitle": "노벤디아 대표", "worksFor": {"@id": "https://novendia.com/#organization"}, "description": "화학 제조회사에서 15년간 공정연구·기술개발·품질관리를 해 온 연구원이자 3년째 달리는 러너. 러너의 피부 쓸림 문제를 직접 겪고 노벤디아 폴리글라이드 스틱을 개발했다.", "sameAs": ["https://blog.naver.com/dusuga"]}]}</script>
 </head>
@@ -262,7 +263,12 @@ main img:not([src*="logo"]){filter:saturate(.72) brightness(.96)}
 <a href="index.html" style="min-height:32px;display:flex;align-items:center">홈</a>
 <a href="brand.html" style="min-height:32px;display:flex;align-items:center">브랜드</a>
 <a href="product.html" style="min-height:32px;display:flex;align-items:center">제품</a>
+<a href="reviews.html" style="min-height:32px;display:flex;align-items:center">후기</a>
+<a href="faq.html" style="min-height:32px;display:flex;align-items:center">FAQ</a>
 <a href="support.html" style="min-height:32px;display:flex;align-items:center">고객센터</a>
+</nav>
+<nav aria-label="러닝 가이드" style="flex:0 1 160px;display:flex;flex-direction:column;gap:4px;font-size:15px">
+<span style="font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:.14em;font-size:15px;color:rgba(242,237,228,.75);margin-bottom:6px">GUIDE</span>
 <a href="guide-chafing.html" style="min-height:32px;display:flex;align-items:center">러닝 쓸림 가이드</a>
 <a href="guide-compare.html" style="min-height:32px;display:flex;align-items:center">쓸림 방지 제품 비교</a>
 </nav>
