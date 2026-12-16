@@ -1,7 +1,19 @@
 User-agent: *
 Allow: /
 
+# 검색·AI 답변 엔진 (명시적 허용)
+User-agent: Yeti
+User-agent: Googlebot
+User-agent: Bingbot
 User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://novendia.com/sitemap.xml
